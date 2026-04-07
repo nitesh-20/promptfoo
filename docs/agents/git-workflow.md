@@ -75,3 +75,4 @@ Wait for CI checks to pass and code review approval before merging.
 - **Never blindly `git add .`** - there may be unrelated files
 - **Always sync with main** before creating PR to avoid conflicts
 - **Don't edit CHANGELOG.md** - it's auto-generated
+
