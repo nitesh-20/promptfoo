@@ -193,3 +193,4 @@ When a fix is released, we will:
 If unsure whether something is in scope, report it anyway.
 
 Thank you for helping keep Promptfoo and its users safe.
+
